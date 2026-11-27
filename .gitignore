@@ -1,0 +1,11 @@
+# Local tooling
+.claude/
+.vercel/
+
+# Source / reference images not used by the site
+images/6f728fff47cd30635aab0e44bb8c5ab0.jpg
+images/Machine-Presentation.png
+
+# OS
+Thumbs.db
+.DS_Store
