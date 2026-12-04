@@ -127,6 +127,21 @@
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Hello from your portfolio')}&body=${encodeURIComponent('Hi Vicheka,\n\nYou can reach me at: ' + v)}`;
   });
 
+  /* ---------- photo lightbox ---------- */
+  const lb = document.getElementById('lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    const lbImg = lb.querySelector('img');
+    const lbCap = lb.querySelector('.lightbox__cap');
+    document.querySelectorAll('[data-full]').forEach(btn => btn.addEventListener('click', () => {
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = btn.querySelector('img').alt;
+      lbCap.textContent = btn.dataset.caption || '';
+      lb.showModal();
+    }));
+    lb.querySelector('.lightbox__close').addEventListener('click', () => lb.close());
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  }
+
   /* ---------- year ---------- */
   document.getElementById('year').textContent = new Date().getFullYear();
 })();

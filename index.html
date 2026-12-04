@@ -74,13 +74,9 @@
           <div class="hero__avail">
             <p class="eyebrow">Available for internships &amp; junior roles <i class="pulse"></i></p>
             <div class="stack-row">
-              <span class="stack-chip" title="Vue.js">
-                <svg viewBox="0 0 24 24"><path d="M2 3h4l6 10 6-10h4L12 21z" fill="#41b883" stroke="none"/><path d="M6.5 3h3L12 7.3 14.5 3h3L12 12.5z" fill="#35495e" stroke="none"/></svg>
-              </span>
-              <span class="stack-chip" title="Nuxt">
-                <svg viewBox="0 0 24 24"><path d="M13.5 19H21l-5.7-9.8L13 13.1 9.7 7.6 3 19h6.5" fill="none" stroke="#00dc82" stroke-width="2" stroke-linejoin="round"/></svg>
-              </span>
-              <span class="stack-chip stack-chip--ts" title="TypeScript">TS</span>
+              <span class="stack-chip" title="Vue.js"><img src="images/skills/vuejs.svg" alt="Vue.js" width="20" height="20" /></span>
+              <span class="stack-chip" title="Nuxt"><img src="images/skills/nuxt.svg" alt="Nuxt" width="20" height="20" /></span>
+              <span class="stack-chip" title="TypeScript"><img src="images/skills/typescript.svg" alt="TypeScript" width="20" height="20" /></span>
               <span class="stack-chip stack-chip--more" title="and more">+</span>
               <small>Vue · Nuxt · TypeScript · Pinia<br />and the tools around them.</small>
             </div>
@@ -96,7 +92,7 @@
             <span>&nbsp;&nbsp;&lt;Hero :name="vicheka" /&gt;</span>
             <span>&lt;/template&gt;</span>
           </div>
-          <img src="images/vicheka-cutout.webp" alt="Portrait of Vy Vicheka in a navy suit, arms crossed" class="hero__photo" width="703" height="864" />
+          <img src="images/vicheka-cutout.webp" alt="Portrait of Vy Vicheka in a navy suit, arms crossed" class="hero__photo" width="450" height="554" />
 
           <aside class="info-card">
             <div>
@@ -119,6 +115,42 @@
             <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></li>
           <li><a href="assets/Vy_Vicheka-CV.pdf" target="_blank" rel="noopener" aria-label="Download CV">
             <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15l3 3 3-3"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TECH MARQUEE ============ -->
+    <section class="marquee" aria-label="Tech stack">
+      <div class="marquee__track">
+        <ul class="marquee__list">
+          <li><img src="images/skills/vuejs.svg" alt="" width="28" height="28" />Vue.js</li>
+          <li><img src="images/skills/nuxt.svg" alt="" width="28" height="28" />Nuxt</li>
+          <li><img src="images/skills/typescript.svg" alt="" width="28" height="28" />TypeScript</li>
+          <li><img src="images/skills/pinia.svg" alt="" width="28" height="28" />Pinia</li>
+          <li><img src="images/skills/javascript.svg" alt="" width="28" height="28" />JavaScript</li>
+          <li><img src="images/skills/html5.svg" alt="" width="28" height="28" />HTML5</li>
+          <li><img src="images/skills/css3.svg" alt="" width="28" height="28" />CSS3</li>
+          <li><img src="images/skills/axios.svg" alt="" width="28" height="28" />Axios</li>
+          <li><img src="images/skills/swagger.svg" alt="" width="28" height="28" />Swagger</li>
+          <li><img src="images/skills/figma.svg" alt="" width="28" height="28" />Figma</li>
+          <li><img src="images/skills/flutter.svg" alt="" width="28" height="28" />Flutter</li>
+          <li><img src="images/skills/git.svg" alt="" width="28" height="28" />Git</li>
+          <li><img src="images/skills/github.svg" alt="" width="28" height="28" class="invert-dark" />GitHub</li>
+        </ul>
+        <ul class="marquee__list" aria-hidden="true">
+          <li><img src="images/skills/vuejs.svg" alt="" width="28" height="28" />Vue.js</li>
+          <li><img src="images/skills/nuxt.svg" alt="" width="28" height="28" />Nuxt</li>
+          <li><img src="images/skills/typescript.svg" alt="" width="28" height="28" />TypeScript</li>
+          <li><img src="images/skills/pinia.svg" alt="" width="28" height="28" />Pinia</li>
+          <li><img src="images/skills/javascript.svg" alt="" width="28" height="28" />JavaScript</li>
+          <li><img src="images/skills/html5.svg" alt="" width="28" height="28" />HTML5</li>
+          <li><img src="images/skills/css3.svg" alt="" width="28" height="28" />CSS3</li>
+          <li><img src="images/skills/axios.svg" alt="" width="28" height="28" />Axios</li>
+          <li><img src="images/skills/swagger.svg" alt="" width="28" height="28" />Swagger</li>
+          <li><img src="images/skills/figma.svg" alt="" width="28" height="28" />Figma</li>
+          <li><img src="images/skills/flutter.svg" alt="" width="28" height="28" />Flutter</li>
+          <li><img src="images/skills/git.svg" alt="" width="28" height="28" />Git</li>
+          <li><img src="images/skills/github.svg" alt="" width="28" height="28" class="invert-dark" />GitHub</li>
         </ul>
       </div>
     </section>
@@ -152,8 +184,13 @@
             <div class="work-card__body">
               <p class="tag-line">Internship · BongKert Solutions</p>
               <h3>Roktenh</h3>
-              <p>SaaS online-store builder for Cambodian businesses. Shipped 2FA, OTP-verified email/phone changes, merchant KYC and remote session logout.</p>
-              <ul class="tags"><li>Vue.js</li><li>Nuxt</li><li>TypeScript</li><li>Pinia</li></ul>
+              <p>Store builder for Cambodian businesses — account security &amp; merchant KYC.</p>
+              <ul class="logos">
+                <li title="Vue.js"><img src="images/skills/vuejs.svg" alt="Vue.js" width="20" height="20" /></li>
+                <li title="Nuxt"><img src="images/skills/nuxt.svg" alt="Nuxt" width="20" height="20" /></li>
+                <li title="TypeScript"><img src="images/skills/typescript.svg" alt="TypeScript" width="20" height="20" /></li>
+                <li title="Pinia"><img src="images/skills/pinia.svg" alt="Pinia" width="20" height="20" /></li>
+              </ul>
             </div>
           </article>
 
@@ -172,8 +209,12 @@
             <div class="work-card__body">
               <p class="tag-line">Course project · Quantum Computing</p>
               <h3>Quantum Cryptography Simulator</h3>
-              <p>A game-style web app that teaches the BB84 quantum key distribution protocol to complete beginners.</p>
-              <ul class="tags"><li>JavaScript</li><li>Education</li></ul>
+              <p>Game-style app that teaches the BB84 quantum key protocol.</p>
+              <ul class="logos">
+                <li title="JavaScript"><img src="images/skills/javascript.svg" alt="JavaScript" width="20" height="20" /></li>
+                <li title="HTML5"><img src="images/skills/html5.svg" alt="HTML5" width="20" height="20" /></li>
+                <li title="CSS3"><img src="images/skills/css3.svg" alt="CSS3" width="20" height="20" /></li>
+              </ul>
               <a class="card-link" href="https://github.com/Vich64/Quantum-Cryptography-Simulator" target="_blank" rel="noopener">Source code <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
@@ -196,8 +237,12 @@
             <div class="work-card__body">
               <p class="tag-line">School project · Team member</p>
               <h3>Finwise</h3>
-              <p>Responsive financial web app UI — dashboards, forms and navigation, with page structure planned as a team.</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <p>Financial web app UI — dashboards, forms and navigation.</p>
+              <ul class="logos">
+                <li title="HTML5"><img src="images/skills/html5.svg" alt="HTML5" width="20" height="20" /></li>
+                <li title="CSS3"><img src="images/skills/css3.svg" alt="CSS3" width="20" height="20" /></li>
+                <li title="JavaScript"><img src="images/skills/javascript.svg" alt="JavaScript" width="20" height="20" /></li>
+              </ul>
             </div>
           </article>
 
@@ -211,8 +256,12 @@
             <div class="work-card__body">
               <p class="tag-line">School project · Team member</p>
               <h3>THMovie</h3>
-              <p>Responsive movie website with listings, detail pages and navigation — built around a clean, usable flow.</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <p>Movie website — listings, detail pages and navigation.</p>
+              <ul class="logos">
+                <li title="HTML5"><img src="images/skills/html5.svg" alt="HTML5" width="20" height="20" /></li>
+                <li title="CSS3"><img src="images/skills/css3.svg" alt="CSS3" width="20" height="20" /></li>
+                <li title="JavaScript"><img src="images/skills/javascript.svg" alt="JavaScript" width="20" height="20" /></li>
+              </ul>
             </div>
           </article>
         </div>
@@ -225,28 +274,59 @@
         <div class="services__intro reveal">
           <h2 class="eyebrow eyebrow--lg">What I do</h2>
           <p class="services__title">Design. Build. Ship.</p>
-          <p class="muted">Front-end work from Figma frame to merged pull request.</p>
+          <p class="muted">From Figma frame to merged PR.</p>
         </div>
-        <div class="service reveal">
-          <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></span>
-          <h3>Front-end development</h3>
-          <p>Production features in Vue.js, Nuxt and TypeScript with Pinia state management.</p>
-        </div>
-        <div class="service reveal">
-          <span class="service__icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="17" y="8" width="5" height="11" rx="1"/><path d="M6 19h6M9 15v4"/></svg></span>
-          <h3>Responsive web design</h3>
-          <p>Layouts that hold up from a small phone to a wide desktop, in HTML5 and CSS3.</p>
-        </div>
-        <div class="service reveal">
-          <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l2 3M14 17l2-3"/></svg></span>
+        <article class="service reveal">
+          <div class="service__top">
+            <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></span>
+            <span class="service__num">01</span>
+          </div>
+          <h3>Front-end</h3>
+          <p>Production-ready features.</p>
+          <ul class="stack">
+            <li title="Vue.js"><img src="images/skills/vuejs.svg" alt="Vue.js" width="20" height="20" /></li>
+            <li title="Nuxt"><img src="images/skills/nuxt.svg" alt="Nuxt" width="20" height="20" /></li>
+            <li title="TypeScript"><img src="images/skills/typescript.svg" alt="TypeScript" width="20" height="20" /></li>
+            <li title="Pinia"><img src="images/skills/pinia.svg" alt="Pinia" width="20" height="20" /></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service__top">
+            <span class="service__icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="17" y="8" width="5" height="11" rx="1"/><path d="M6 19h6M9 15v4"/></svg></span>
+            <span class="service__num">02</span>
+          </div>
+          <h3>Responsive web</h3>
+          <p>Phone to wide desktop.</p>
+          <ul class="stack">
+            <li title="HTML5"><img src="images/skills/html5.svg" alt="HTML5" width="20" height="20" /></li>
+            <li title="CSS3"><img src="images/skills/css3.svg" alt="CSS3" width="20" height="20" /></li>
+            <li title="JavaScript"><img src="images/skills/javascript.svg" alt="JavaScript" width="20" height="20" /></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service__top">
+            <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l2 3M14 17l2-3"/></svg></span>
+            <span class="service__num">03</span>
+          </div>
           <h3>API integration</h3>
-          <p>REST APIs wired up with Axios, documented and tested against Swagger specs.</p>
-        </div>
-        <div class="service reveal">
-          <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+          <p>REST APIs, wired up cleanly.</p>
+          <ul class="stack">
+            <li title="Axios"><img src="images/skills/axios.svg" alt="Axios" width="20" height="20" /></li>
+            <li title="Swagger"><img src="images/skills/swagger.svg" alt="Swagger" width="20" height="20" /></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service__top">
+            <span class="service__icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+            <span class="service__num">04</span>
+          </div>
           <h3>UI/UX &amp; mobile</h3>
-          <p>Interfaces prototyped in Figma and mobile UI built with Flutter.</p>
-        </div>
+          <p>Prototype, then build.</p>
+          <ul class="stack">
+            <li title="Figma"><img src="images/skills/figma.svg" alt="Figma" width="20" height="20" /></li>
+            <li title="Flutter"><img src="images/skills/flutter.svg" alt="Flutter" width="20" height="20" /></li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -305,7 +385,7 @@
         <div class="exp__head reveal">
           <h2 class="eyebrow eyebrow--lg">Experience</h2>
           <p class="exp__title">Real teams,<br /><span>real releases.</span></p>
-          <p class="muted">From a production SaaS codebase to a classroom of students — the work that shaped how I build.</p>
+          <p class="muted">From a production SaaS codebase to a classroom of students.</p>
           <a href="assets/Vy_Vicheka-CV.pdf" target="_blank" rel="noopener" class="btn btn--outline">Download full CV
             <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
         </div>
@@ -314,40 +394,156 @@
           <li class="tl reveal">
             <div class="tl__meta"><span class="tl__date">Apr – Jul 2026</span><span class="badge">Internship</span></div>
             <h3>Web Developer Intern</h3>
-            <p class="tl__org">BongKert Solutions Co., Ltd. · Roktenh Web Application</p>
-            <ul>
-              <li>Built features for Roktenh, a SaaS online-store builder for Cambodian businesses</li>
-              <li>Implemented 2FA (enable/disable) and OTP-verified email and phone changes</li>
-              <li>Delivered the merchant KYC submission flow and KYC-based field restrictions</li>
-              <li>Built device fingerprinting, a recent-devices list and remote session logout</li>
-              <li>Integrated REST APIs for account and store settings — all 14 features merged</li>
+            <p class="tl__org">BongKert Solutions · Roktenh SaaS store builder</p>
+            <ul class="feat">
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></span>Two-factor auth</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 12h.01M10.5 12h.01M14 12h.01M17.5 12h.01"/></svg></span>OTP verification</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.6-2.2 3-2.2s2.5.7 3 2.2M14 10h4M14 13h3"/></svg></span>Merchant KYC</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M6.5 7.5A7 7 0 0 1 19 12v1M5 11.5a7 7 0 0 0 0 1.5c0 2 .5 3.5 1.5 5M9 21c-1-2-1.5-4.5-1.5-8a4.5 4.5 0 0 1 9 0c0 1 0 2-.2 3M12 13c0 3 .5 5.5 2 8M18 17.5c.3 1 .7 2 1.2 2.5"/></svg></span>Device fingerprint</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="17" y="8" width="5" height="11" rx="1"/><path d="M6 19h6M9 15v4"/></svg></span>Recent devices</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></span>Remote logout</li>
             </ul>
-            <ul class="tags"><li>Vue.js</li><li>Nuxt</li><li>TypeScript</li><li>Pinia</li><li>Axios</li><li>Swagger</li><li>Figma</li><li>GitHub</li></ul>
+            <div class="merged">
+              <span>Features merged</span>
+              <b><i></i></b>
+              <em>14 / 14</em>
+            </div>
+            <ul class="logos logos--lg">
+              <li title="Vue.js"><img src="images/skills/vuejs.svg" alt="Vue.js" width="22" height="22" /></li>
+              <li title="Nuxt"><img src="images/skills/nuxt.svg" alt="Nuxt" width="22" height="22" /></li>
+              <li title="TypeScript"><img src="images/skills/typescript.svg" alt="TypeScript" width="22" height="22" /></li>
+              <li title="Pinia"><img src="images/skills/pinia.svg" alt="Pinia" width="22" height="22" /></li>
+              <li title="Axios"><img src="images/skills/axios.svg" alt="Axios" width="22" height="22" /></li>
+              <li title="Swagger"><img src="images/skills/swagger.svg" alt="Swagger" width="22" height="22" /></li>
+              <li title="Figma"><img src="images/skills/figma.svg" alt="Figma" width="22" height="22" /></li>
+              <li title="GitHub"><img src="images/skills/github.svg" alt="GitHub" width="22" height="22" class="invert-dark" /></li>
+            </ul>
           </li>
           <li class="tl reveal">
             <div class="tl__meta"><span class="tl__date">Jul – Sep 2025</span><span class="badge badge--sage">Achievement</span></div>
             <h3>Next-Gen Engagement Program</h3>
-            <p class="tl__org">Teaching</p>
-            <ul><li>Successfully taught 30+ bachelor's students core software development skills, including programming</li></ul>
+            <div class="big-stat">
+              <span class="big-stat__ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .6 3.3 2.6 3.5 5.5"/></svg></span>
+              <b>30+</b>
+              <span>bachelor's students taught<br />software development</span>
+            </div>
           </li>
           <li class="tl reveal">
             <div class="tl__meta"><span class="tl__date">Aug – Oct 2024</span><span class="badge badge--sage">Volunteer</span></div>
             <h3>Software Skills Instructor</h3>
-            <p class="tl__org">Khoding Hero Program · Team member</p>
-            <ul>
-              <li>Taught programming and software basics to middle school students</li>
-              <li>Prepared lessons, exams and assessments; supported teammates in class</li>
-              <li>Provided basic IT support, including computer setup and troubleshooting</li>
+            <p class="tl__org">Khoding Hero · middle-school students</p>
+            <ul class="feat feat--sage">
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3"/></svg></span>Coding basics</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9zM7 5.5H5v15h14v-15h-2M9 12l2 2 4-4M9 17h6"/></svg></span>Lessons &amp; exams</li>
+              <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span>IT support</li>
             </ul>
           </li>
           <li class="tl reveal">
             <div class="tl__meta"><span class="tl__date">2024 – Present</span><span class="badge badge--line">Education</span></div>
-            <h3>Bachelor of Computer Science</h3>
-            <p class="tl__org">Cambodia Academy of Digital Technology (CADT) · Software Engineering</p>
+            <div class="edu">
+              <span class="big-stat__ico"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span>
+              <div>
+                <h3>Bachelor of Computer Science</h3>
+                <p class="tl__org">CADT · Software Engineering</p>
+              </div>
+            </div>
           </li>
         </ol>
       </div>
     </section>
+
+    <!-- ============ VOLUNTEER & ACTIVITIES ============ -->
+    <section class="section section--light" id="beyond">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <h2 class="eyebrow eyebrow--lg">Beyond code</h2>
+            <p class="exp__title beyond__title">Volunteering <span>&amp; creative work.</span></p>
+          </div>
+        </div>
+
+        <div class="beyond">
+          <!-- KHoding Hero -->
+          <article class="moment reveal">
+            <button class="moment__media" type="button" data-full="images/khoding-hero-2024.webp" data-caption="KHoding Hero 2024 — volunteer team, hosted by CADT" aria-label="View KHoding Hero photo full size">
+              <img src="images/khoding-hero-2024.webp" alt="Vy Vicheka with the KHoding Hero 2024 volunteer team and school staff in front of a classroom" width="1280" height="960" loading="lazy" />
+              <span class="moment__badge"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>Volunteer</span>
+              <span class="moment__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+            </button>
+            <div class="moment__body">
+              <p class="tl__date">Aug – Oct 2024</p>
+              <h3>KHoding Hero 2024</h3>
+              <p class="moment__sub">Software Skills Instructor · Team Wired Wizards · hosted by CADT</p>
+              <ul class="feat feat--sage feat--2">
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3"/></svg></span>Taught coding basics</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .6 3.3 2.6 3.5 5.5"/></svg></span>Middle-school students</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9zM7 5.5H5v15h14v-15h-2M9 12l2 2 4-4M9 17h6"/></svg></span>Lessons &amp; exams</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span>IT support</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Short video competition -->
+          <article class="moment reveal">
+            <button class="moment__media" type="button" data-full="images/short-video-competition.webp" data-caption="Short Video Competition — eXpert Education × Sony · 5th place" aria-label="View short video competition photo full size">
+              <img src="images/short-video-competition.webp" alt="Vy Vicheka and two teammates holding certificates at the eXpert Education and Sony short video competition" width="1280" height="960" loading="lazy" />
+              <span class="moment__badge moment__badge--gold"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>5th place</span>
+              <span class="moment__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+            </button>
+            <div class="moment__body">
+              <p class="tl__date">Competition · Team of 3</p>
+              <h3>Short Video Competition</h3>
+              <p class="moment__sub">eXpert Education × Sony · short film made with my team</p>
+              <div class="role">
+                <span class="role__ico"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></span>
+                <div><small>My role</small><b>Photographer</b></div>
+                <span class="role__place"><b>5<sup>th</sup></b><small>place</small></span>
+              </div>
+              <ul class="feat feat--2">
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></span>Video production</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .6 3.3 2.6 3.5 5.5"/></svg></span>Teamwork</li>
+              </ul>
+              <a class="watch" href="https://www.tiktok.com/@hengputh/video/7571815614415670545" target="_blank" rel="noopener">
+                <span class="watch__play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+                <span><b>Watch our film</b><small>on TikTok</small></span>
+                <svg class="watch__arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- BFG Charity Gala Night -->
+          <article class="moment reveal">
+            <button class="moment__media" type="button" data-full="images/bfg-charity-gala.webp" data-caption="Born for Greatness Charity Gala — volunteer team, “We Are Tiny Toones” campaign" aria-label="View BFG Charity Gala Night photo full size">
+              <img src="images/bfg-charity-gala.webp" alt="Vy Vicheka with the Born for Greatness charity gala volunteer team holding certificates" width="1280" height="853" loading="lazy" style="object-position: 50% 78%" />
+              <span class="moment__badge"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg>Charity</span>
+              <span class="moment__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+            </button>
+            <div class="moment__body">
+              <p class="tl__date">Volunteer · Charity event</p>
+              <h3>BFG Charity Gala Night</h3>
+              <p class="moment__sub">Born for Greatness · “We Are Tiny Toones” campaign</p>
+              <p class="moment__note">Art made by artists with at-risk kids, auctioned to help save Tiny Toones.</p>
+              <div class="role role--sage">
+                <span class="role__ico"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a3.5 3.5 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></span>
+                <div><small>My role</small><b>Marketing team</b></div>
+              </div>
+              <ul class="feat feat--sage feat--2">
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.6-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5c0-4.2-4-7.6-9-7.6z"/><circle cx="7.5" cy="11.5" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/><circle cx="17" cy="11" r="1"/></svg></span>“I am Great” art contest</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M14 5l5 5M11 8l5 5M12.5 6.5l4 4-3 3-4-4zM10 12l-7 7M4 21h9"/></svg></span>Silent auction</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Station 350 gallery</li>
+                <li><span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg></span>Fundraising for kids</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+      <button class="lightbox__close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <img src="" alt="" />
+      <p class="lightbox__cap"></p>
+    </dialog>
 
     <!-- ============ PROCESS ============ -->
     <section class="section section--light process-sec">
@@ -360,23 +556,23 @@
           <div class="process__line" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           <div class="step reveal">
             <h3><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Understand</h3>
-            <p>Read the ticket, the API docs and the users behind them.</p>
+            <p>Users, ticket, API docs.</p>
           </div>
           <div class="step reveal">
             <h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg>Plan</h3>
-            <p>Map page structure, states and user flow with the team.</p>
+            <p>Pages, states, user flow.</p>
           </div>
           <div class="step reveal">
             <h3><svg viewBox="0 0 24 24"><path d="M15 4l5 5L9 20H4v-5z"/></svg>Design</h3>
-            <p>Check layouts in Figma before a line of code is written.</p>
+            <p>Layouts in Figma first.</p>
           </div>
           <div class="step reveal">
             <h3><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3"/></svg>Build</h3>
-            <p>Typed components, clean stores, real API integration.</p>
+            <p>Typed components, real APIs.</p>
           </div>
           <div class="step reveal">
             <h3><svg viewBox="0 0 24 24"><path d="M5 15c-1 1-1.5 4-1.5 4s3-.5 4-1.5M9 15l-3-3c2-6 7-9 14-9 0 7-3 12-9 14z"/><circle cx="14.5" cy="9.5" r="1.5"/></svg>Ship</h3>
-            <p>Debug, review, refine — then merge with confidence.</p>
+            <p>Debug, review, merge.</p>
           </div>
         </div>
       </div>
@@ -417,27 +613,54 @@
           <p class="exp__title">Skills I bring<br /><span>to the team.</span></p>
         </div>
 
-        <div class="skill-card reveal">
+        <div class="skill-card skill-card--full reveal">
           <h3><span class="n">01</span>Front-end</h3>
-          <ul class="chips"><li>Vue.js</li><li>Nuxt</li><li>TypeScript</li><li>Pinia</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul>
+          <ul class="tiles">
+            <li><img src="images/skills/vuejs.svg" alt="" width="34" height="34" loading="lazy" /><span>Vue.js</span></li>
+            <li><img src="images/skills/nuxt.svg" alt="" width="34" height="34" loading="lazy" /><span>Nuxt</span></li>
+            <li><img src="images/skills/typescript.svg" alt="" width="34" height="34" loading="lazy" /><span>TypeScript</span></li>
+            <li><img src="images/skills/pinia.svg" alt="" width="34" height="34" loading="lazy" /><span>Pinia</span></li>
+            <li><img src="images/skills/javascript.svg" alt="" width="34" height="34" loading="lazy" /><span>JavaScript</span></li>
+            <li><img src="images/skills/html5.svg" alt="" width="34" height="34" loading="lazy" /><span>HTML5</span></li>
+            <li><img src="images/skills/css3.svg" alt="" width="34" height="34" loading="lazy" /><span>CSS3</span></li>
+          </ul>
         </div>
         <div class="skill-card reveal">
           <h3><span class="n">02</span>Integration</h3>
-          <ul class="chips"><li>REST APIs</li><li>Axios</li><li>Swagger</li></ul>
+          <ul class="tiles">
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h6M4 17h10"/><circle cx="18" cy="12" r="3"/><path d="M14 7l2 3M14 17l2-3"/></svg></span><span>REST APIs</span></li>
+            <li><img src="images/skills/axios.svg" alt="" width="34" height="34" loading="lazy" /><span>Axios</span></li>
+            <li><img src="images/skills/swagger.svg" alt="" width="34" height="34" loading="lazy" /><span>Swagger</span></li>
+          </ul>
         </div>
         <div class="skill-card reveal">
           <h3><span class="n">03</span>Design &amp; mobile</h3>
-          <ul class="chips"><li>Responsive design</li><li>UI/UX principles</li><li>Figma</li><li>Flutter</li></ul>
+          <ul class="tiles">
+            <li><img src="images/skills/figma.svg" alt="" width="34" height="34" loading="lazy" /><span>Figma</span></li>
+            <li><img src="images/skills/flutter.svg" alt="" width="34" height="34" loading="lazy" /><span>Flutter</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="1.5"/><rect x="17" y="8" width="5" height="11" rx="1"/><path d="M6 19h6M9 15v4"/></svg></span><span>Responsive</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span><span>UI/UX</span></li>
+          </ul>
         </div>
         <div class="skill-card reveal">
           <h3><span class="n">04</span>Workflow</h3>
-          <ul class="chips"><li>Git</li><li>GitHub</li><li>Debugging</li><li>Problem solving</li></ul>
+          <ul class="tiles">
+            <li><img src="images/skills/git.svg" alt="" width="34" height="34" loading="lazy" /><span>Git</span></li>
+            <li><img src="images/skills/github.svg" alt="" width="34" height="34" loading="lazy" class="invert-dark" /><span>GitHub</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="8" y="6" width="8" height="14" rx="4"/><path d="M12 10v6M8 11H4M8 16H4M16 11h4M16 16h4M9 7L7 4M15 7l2-3"/></svg></span><span>Debugging</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span>Problem solving</span></li>
+          </ul>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card skill-card--span2 reveal">
           <h3><span class="n">05</span>Soft skills</h3>
-          <ul class="chips chips--sage"><li>Teamwork</li><li>Time management</li><li>Effective communication</li><li>Critical thinking</li></ul>
+          <ul class="tiles tiles--sage">
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .6 3.3 2.6 3.5 5.5"/></svg></span><span>Teamwork</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>Time management</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span><span>Communication</span></li>
+            <li><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M9.5 4A3.5 3.5 0 0 0 6 7.5a3.5 3.5 0 0 0-2 6.3A3.5 3.5 0 0 0 9.5 20h.5V4zM14.5 4A3.5 3.5 0 0 1 18 7.5a3.5 3.5 0 0 1 2 6.3 3.5 3.5 0 0 1-5.5 6.2H14V4z"/></svg></span><span>Critical thinking</span></li>
+          </ul>
         </div>
-        <div class="skill-card reveal">
+        <div class="skill-card skill-card--lang reveal">
           <h3><span class="n">06</span>Languages</h3>
           <div class="lang"><span>Khmer</span><em>Native</em><i style="--w:100%"></i></div>
           <div class="lang"><span>English</span><em>Intermediate</em><i style="--w:62%"></i></div>
@@ -453,6 +676,7 @@
           <p class="muted">Have an internship, a junior role or a project in mind? I'd love to hear from you.</p>
           <ul class="contact__list">
             <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:vicheka.vy@student.cadt.edu.kh">vicheka.vy@student.cadt.edu.kh</a></li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:callmevichika@gmail.com">callmevichika@gmail.com</a></li>
             <li><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+855973317917">+855 97 331 7917</a></li>
             <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Phnom Penh, Cambodia</li>
           </ul>
@@ -505,14 +729,15 @@
           <li><a href="#home">Home</a></li><li><a href="#experience">Experience</a></li>
           <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
           <li><a href="#services">Services</a></li><li><a href="#contact">Let's talk</a></li>
-          <li><a href="#work">Work</a></li>
+          <li><a href="#work">Work</a></li><li><a href="#beyond">Volunteering</a></li>
         </ul>
       </div>
       <div>
         <p class="footer__h">Find me</p>
         <ul class="footer__links">
           <li><a href="https://github.com/Vich64" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="mailto:vicheka.vy@student.cadt.edu.kh">Email</a></li>
+          <li><a href="mailto:vicheka.vy@student.cadt.edu.kh">School email</a></li>
+          <li><a href="mailto:callmevichika@gmail.com">Gmail</a></li>
           <li><a href="assets/Vy_Vicheka-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         </ul>
       </div>
